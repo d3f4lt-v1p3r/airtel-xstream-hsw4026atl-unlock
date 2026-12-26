@@ -3,8 +3,6 @@
 Turning a **suspended / out-of-subscription Airtel Xstream Smart Box** into an open,
 ad-free Android TV box — no root, with the bootloader left locked.
 
-> **Status:** draft in progress. Remaining ⏳ item: the exact EnableADB source link.
-
 > ⚠️ **Disclaimer / scope.** This documents what was done on a box that was **bought
 > outright** and is **no longer on any Airtel subscription**. It does not bypass DRM for
 > paid content, does not unlock the bootloader, and does not touch anything that requires
@@ -26,10 +24,6 @@ ad-free Android TV box — no root, with the bootloader left locked.
 | Kernel | 4.9.336 |
 | Bootloader | **Locked** (dm-verity, anti-rollback) — left untouched |
 | Network name | `XStream_Smart_Box_001` |
-
-> **Note — two devices, don't confuse them.** The box outputs over HDMI to a **Xiaomi Mi
-> TV**, which has its *own* Android TV built in. The Mi TV's Android had ADB open out of
-> the box; the **Xstream box did not**. Everything here is about the Xstream box.
 
 ---
 
